@@ -4,8 +4,8 @@ Official Beta Releases repository for **PokéHorde Helper** — a strictly read-
 
 - **Download & Showcase:** https://pokehorde-dps-relay.pokehordehelper.workers.dev/beta
 - **Privacy Policy:** https://pokehorde-dps-relay.pokehordehelper.workers.dev/privacy
-- **Latest Beta:** `v1.4.0-beta` (`pokehorde-dps-v1.4.0-beta.zip`, `112665` bytes)
-- **SHA-256:** `defeaa486c113cf39ee4f62c2ca3780fc83d3cb39d54f5089b3d71046ecca6ec`
+- **Latest Beta:** `v1.4.0-beta` (`pokehorde-dps-v1.4.0-beta.zip`, `114348` bytes)
+- **SHA-256:** `113ec7a7b20a877232280cb3d7f5ae0fa9661f96c56c9b35239c58ce1cfe0c57`
 
 ## Features
 - **Expedition Boss DPS Meter**:
@@ -44,3 +44,4 @@ Official Beta Releases repository for **PokéHorde Helper** — a strictly read-
 - **100% unminified, readable JavaScript** inside `src/` (no obfuscation, no `eval`).
 - **Strictly read-only** (`pokehorde.com/*` only — never injects packets, never reads passwords, cookies, or Firebase tokens).
 - In the **Beta build**, anonymous *Skill Calibration Logs* start **ON** to calibrate DPS formulas faster; you can turn it **OFF in 1 click** inside the popup at any time.
+
