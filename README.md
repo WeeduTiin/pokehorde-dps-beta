@@ -1,4 +1,4 @@
-# PokéHorde Boss DPS Meter (Beta Releases)
+# PokéHorde Helper (Beta Releases)
 
 > **Official Beta Showcase & Install Guide:** https://pokehorde-dps-relay.pokehordehelper.workers.dev/beta
 
