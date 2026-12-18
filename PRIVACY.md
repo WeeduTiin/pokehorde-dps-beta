@@ -1,6 +1,6 @@
 # Privacy Policy — PokéHorde Boss DPS Meter
 
-_Last updated: 2026-12-18 (v1.3.0)_ · Hosted URL: `https://pokehorde-dps-relay.pokehordehelper.workers.dev/beta`
+_Last updated: 2026-12-18 (v1.3.0)_ · Hosted URL: `https://pokehorde-dps-relay.pokehordehelper.workers.dev/privacy`
 
 ## English
 
@@ -13,7 +13,7 @@ It **never** reads, stores, modifies, or transmits PokéHorde passwords, Firebas
 All settings (`soloMode`, `customName`, `partyCode`, `lang`, `hudScale`, `telemetryOptIn`, HUD position/lock/Mini HUD state), last boss summaries (`lastBossReport`), and public cache entries (`versionCheckCache`, `passivesCache`, `calibrationCache`) stay locally inside your Chrome profile.
 
 ### 3. External Network Requests
-- **Party Sync (`Online` mode, enabled by default):** When fighting a boss, the extension connects over WebSocket (`wss://pokehorde-dps-relay.ivan-weedutiin.workers.dev/ws`) to sync room damage totals with other extension users on the same boss / party code. Payload includes only an ephemeral per-install room ID, your configured display name, active Pokémon dex ID, total damage, DPS, and fight state (`fighting` / `ended`). Rooms expire automatically from memory shortly after the fight ends.
+- **Party Sync (`Online` mode, enabled by default):** When fighting a boss, the extension connects over WebSocket (`wss://pokehorde-dps-relay.pokehordehelper.workers.dev/ws`) to sync room damage totals with other extension users on the same boss / party code. Payload includes only an ephemeral per-install room ID, your configured display name, active Pokémon dex ID, total damage, DPS, and fight state (`fighting` / `ended`). Rooms expire automatically from memory shortly after the fight ends.
 - **`Solo` mode:** Disables WebSocket party sync completely so fight totals remain 100% local.
 - **Public static data:** Periodically fetches extension update version (`/version`), Expedition passive descriptions (`/passives`), calibration multipliers (`/calibration`), and public Pokémon types/sprites from `pokeapi.co` and `raw.githubusercontent.com/PokeAPI/sprites`.
 
@@ -36,7 +36,7 @@ PokéHorde Boss DPS Meter работает строго в режиме **чте
 Настройки (`soloMode`, `customName`, `partyCode`, `lang`, `hudScale`, `telemetryOptIn`, позиция/блокировка/режим Mini HUD), отчёт последнего босса (`lastBossReport`) и кеш версий/пассивок/калибровки хранятся локально в вашем браузере.
 
 ### 3. Сетевые запросы
-- **Синхронизация в группе (`Онлайн`):** во время боя с боссом расширение подключается к WebSocket (`wss://pokehorde-dps-relay.ivan-weedutiin.workers.dev/ws`) для обмена общим уроном с союзниками. Передаются только временный ID сессии, отображаемое имя, номер покедекса, урон, DPS и статус боя.
+- **Синхронизация в группе (`Онлайн`):** во время боя с боссом расширение подключается к WebSocket (`wss://pokehorde-dps-relay.pokehordehelper.workers.dev/ws`) для обмена общим уроном с союзниками. Передаются только временный ID сессии, отображаемое имя, номер покедекса, урон, DPS и статус боя.
 - **Режим `Соло`:** полностью отключает отправку урона и ников на сервер.
 - **Публичные справочники:** расширение запрашивает актуальную версию (`/version`), описания пассивок (`/passives`), таблицу калибровки (`/calibration`), а также типы и спрайты покемонов с `pokeapi.co` и `raw.githubusercontent.com/PokeAPI/sprites`.
 
