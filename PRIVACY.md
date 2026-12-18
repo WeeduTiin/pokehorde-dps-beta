@@ -1,6 +1,6 @@
 # Privacy Policy — PokéHorde Boss DPS Meter
 
-_Last updated: 2026-12-18 (v1.3.0)_ · Hosted URL: `https://pokehorde-dps-relay.ivan-weedutiin.workers.dev/privacy`
+_Last updated: 2026-12-18 (v1.3.0)_ · Hosted URL: `https://pokehorde-dps-relay.pokehordehelper.workers.dev/beta`
 
 ## English
 
