@@ -7,8 +7,14 @@ Official Beta Releases repository for **PokéHorde Helper** — a strictly read-
 - **Latest Beta:** `v1.4.0-beta` (`pokehorde-dps-v1.4.0-beta.zip`, `112665` bytes)
 - **SHA-256:** `defeaa486c113cf39ee4f62c2ca3780fc83d3cb39d54f5089b3d71046ecca6ec`
 
-## What's New in `v1.4.0-beta`
-- **Renamed to PokéHorde Helper** — expanding beyond DPS tracking into a full Expedition companion.
+## Features
+- **Expedition Boss DPS Meter**:
+  - Real-time personal damage, DPS, and share on Expedition bosses.
+  - Per-skill damage breakdown (`LMB / RMB / Q / E / Space`) across Pokémon swaps, calibrated from live game formulas.
+  - Live **multiplayer party sync** (public boss rooms or private party/guild codes) plus offline **Solo** mode.
+  - Boss type weakness pills, Pokémon sprites, **Mini HUD** mode, scalable overlay (`90% / 100% / 115%`), click-through Lock (`Alt+L`), Preview (`Alt+M`), and **Last Boss** report (`Alt+H`).
+  - Exportable 2x **PNG report cards** and 1-line chat summaries.
+  - Collapsible **Type Passives (Expedition)** reference for all 18 types (auto-synced with game patch detection).
 - **Floating Expedition Radar** (click **Open Radar** in the extension popup):
   - Real `pokehorde.com` Expedition map with high-contrast coral biome contour highlights.
   - Live **5-hour generation rotation (`Gen 1–9`)** tracker & countdown timer.
@@ -20,7 +26,13 @@ Official Beta Releases repository for **PokéHorde Helper** — a strictly read-
   - Independent **On / Off** toggles for **Zone Boss** (purple crown, alerts 2 min before & on spawn) and **Rare Elite** (gold crown).
   - Clean SVG crown sprites, optional Web Audio alert sound, and `Zone · Biome` display (no raw coordinates).
   - Once-per-session notification when a favorited Pokémon is in the active rotation.
-- **Full 5-language localization** (`EN`, `RU`, `ES`, `PT`, `DE`) for all new Radar & Elite UI labels.
+- **5 Languages**: `EN`, `RU`, `ES`, `PT`, `DE`.
+
+## What's New in `v1.4.0-beta`
+- **Renamed to PokéHorde Helper** — expanding beyond DPS tracking into a full Expedition companion.
+- Added the **Floating Expedition Radar** (5h rotation, search, coral biome highlights, expand-on-click, hover sprite tooltips, Favorites).
+- Added **Elite Spawn Alerts** (`Zone Boss` & `Rare Elite` independent toggles, SVG crowns, sound, favorite-in-rotation alerts).
+- Added full 5-language localization for all new Radar & Elite UI labels.
 - **Bug fixes**: Fixed `Unchecked runtime.lastError` in `popup.html` when sending messages to non-game tabs or closing popups quickly.
 
 ## How to Install (30 seconds)
