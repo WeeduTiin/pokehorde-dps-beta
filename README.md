@@ -1,6 +1,6 @@
 # PokéHorde Boss DPS Meter (Beta Releases)
 
-> **Official Beta Showcase & Install Guide:** https://pokehorde-dps-relay.ivan-weedutiin.workers.dev/beta
+> **Official Beta Showcase & Install Guide:** https://pokehorde-dps-relay.pokehordehelper.workers.dev/beta
 
 A lightweight, strictly **read-only** Chromium (MV3) overlay for **PokéHorde (`https://pokehorde.com`)** that tracks live Expedition boss damage, DPS, skill breakdowns (`LMB / RMB / Q / E / Space`), boss type weaknesses, Mini HUD, and synced party damage.
 
