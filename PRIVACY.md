@@ -17,9 +17,9 @@ All settings (`soloMode`, `customName`, `partyCode`, `lang`, `hudScale`, `teleme
 - **`Solo` mode:** Disables WebSocket party sync completely so fight totals remain 100% local.
 - **Public static data:** Periodically fetches extension update version (`/version`), Expedition passive descriptions (`/passives`), calibration multipliers (`/calibration`), and public Pokémon types/sprites from `pokeapi.co` and `raw.githubusercontent.com/PokeAPI/sprites`.
 
-### 4. Optional Skill Telemetry (`telemetryOptIn`, disabled by default)
-Anonymous combat calibration telemetry is **strictly opt-in (`false` by default)**.
-- If you enable it in the popup (`Share Skill Data -> On`), after a boss fight ends, the extension sends one anonymous JSON summary to `/telemetry` containing: boss dex/level, Pokémon species/move slots, hit timing offsets, and per-slot damage totals.
+### 4. Skill Calibration Telemetry (`telemetryOptIn`)
+Anonymous combat calibration telemetry is **disabled by default in standard / Store builds** (`false`), and **enabled by default with clear disclosure in clearly labeled `BETA` test builds** (`true`, 1-click disable inside the popup at any time).
+- When active, after a boss fight ends, the extension sends one anonymous JSON summary to `/telemetry` containing: boss dex/level, Pokémon species/move slots, hit timing offsets, and per-slot damage totals.
 - It **never** sends your trainer name, party code, room ID, PokéHorde account info, or IP tracking identifiers.
 - Telemetry rows are stored in a circular SQLite buffer capped at **1,500 entries** (oldest records are automatically deleted as new ones arrive) and exported only by the extension maintainer via an encrypted token (`TELEMETRY_TOKEN`) to tune shared calibration constants.
 
@@ -40,7 +40,7 @@ PokéHorde Boss DPS Meter работает строго в режиме **чте
 - **Режим `Соло`:** полностью отключает отправку урона и ников на сервер.
 - **Публичные справочники:** расширение запрашивает актуальную версию (`/version`), описания пассивок (`/passives`), таблицу калибровки (`/calibration`), а также типы и спрайты покемонов с `pokeapi.co` и `raw.githubusercontent.com/PokeAPI/sprites`.
 
-### 4. Добровольная телеметрия навыков (`telemetryOptIn`, выкл. по умолчанию)
-Анонимная отправка статистики навыков **отключена по умолчанию**.
-- Только если вы сами включите её в меню расширения (`Данные навыков -> Вкл`), после боя на `/telemetry` отправляется анонимный слепок таймингов и урона скиллов (без ника игрока, кода группы и учётных данных).
+### 4. Телеметрия калибровки навыков (`telemetryOptIn`)
+Анонимная отправка статистики навыков **выключена по умолчанию в обычной сборке** и **включена по умолчанию с явным предупреждением в тестовой `BETA`-сборке** (отключается в 1 клик в меню расширения в любой момент).
+- Когда опция включена, после боя на `/telemetry` отправляется анонимный слепок таймингов и урона скиллов (без ника игрока, кода группы и учётных данных).
 - Сервер хранит кольцевой буфер максимум на **1 500 записей** (старые автоматически перезаписываются) исключительно для уточнения формул калибровки.
